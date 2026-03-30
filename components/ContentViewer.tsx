@@ -19,7 +19,7 @@ export default function ContentViewer({
   }
 
   return (
-    <div className="flex-1 p-6">
+    <div className="flex-1 h-screen bg-gray-100 p-6 overflow-y-auto">
       <div className="bg-white p-6 rounded-xl shadow">
         <div className="flex gap-3 mb-6">
           {["text", "image", "video", "pdf"].map((t) => (
